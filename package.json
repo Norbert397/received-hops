@@ -1,0 +1,41 @@
+{
+  "name": "received-hops",
+  "version": "0.1.0",
+  "description": "Show the relay path of an e-mail: parse Received headers into hops with timestamps and delays (JavaScript port of mailhops)",
+  "keywords": [
+    "email",
+    "received",
+    "headers",
+    "smtp",
+    "eml",
+    "forensics",
+    "mailhops"
+  ],
+  "homepage": "https://github.com/Norbert397/received-hops",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Norbert397/received-hops.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Norbert397/received-hops/issues"
+  },
+  "license": "MIT",
+  "author": "Adrian Wilczynski <adrian.wilczynski.u8@research.strp.space>",
+  "contributors": [
+    "Tomasz Brandt <tomasz.brandt.x4@mail.strp.space>"
+  ],
+  "main": "src/index.js",
+  "bin": {
+    "received-hops": "bin/received-hops.js"
+  },
+  "files": [
+    "src/",
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
